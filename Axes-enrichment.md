@@ -101,25 +101,27 @@ This is done with an ImJoy plugin that can be installed from [**here**]().
 
 The strict file-organization permits to batch process an entire folder. 
 
-From the plugin menu, you have to specify a few parameters 
-
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/axes-enrich-plugin-menu.png" width="400px"  alt="axes-enrich-plugin-menu.png" >
-
-
-You have to specify
-
-1. Path to analysis folder.
-2. Image size
-3. Maximum distance that an RNA can be away from the outlined axes and still be considered.
-4. Size of smoothing average window.
-5. Pressing on the plugin name will then process all files where spot detection results and an annotated axes is present.
-
 ### Overview of analysis
 
 1. Each RNA is assinged to the closest point on the axes. RNAs that are further away than the defined threshold will be ignored. 
 2. Distance along the axis is calculated.
    1. **0**: position of the "bend", i.e. the point that is the furthest on the left.
    2. Measurements start at the upper right part, i.e. negative distances are reported for the upper part. 
+
+### Using the plugin
+
+From the plugin menu, you have to specify some parameters 
+
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/axes-enrich-plugin-menu.png" width="400px"  alt="axes-enrich-plugin-menu.png" >
+
+Option            | Type | Default           | Description
+------------------|------|-------------------|-----------------------------------------------------------------
+`Path ANALYSIS`   | str  |                   | Full path to folder containing the analysis results.
+`Image size       | int  | 1024,1024         | Image size in pix in YX. Dimensions are separated by `,`
+`MAX dist`        | int  | 100               | Maximum allowed distance between an RNA and the outlined axes.
+`N avg`           | in   | 20                | Size of running average [pix] window to smooth data.
+
+Once specified, you can press on the plugin name and the folder will be processed. 
 
 ## Results
 
