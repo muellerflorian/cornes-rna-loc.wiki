@@ -5,6 +5,6 @@
     * [Enrichment along axes][axes-enrich]
 
 [home]: https://github.com/muellerflorian/cornes-rna-loc/wiki/Home
-[ImJoy]: https://github.com/muellerflorian/cornes-rna-loc/ImJoy
-[axes-enrich]: https://github.com/muellerflorian/cornes-rna-loc/Axes-enrichment
+[ImJoy]: https://github.com/muellerflorian/cornes-rna-loc/wiki/ImJoy
+[axes-enrich]: https://github.com/muellerflorian/cornes-rna-loc/wiki/Axes-enrichment
 
