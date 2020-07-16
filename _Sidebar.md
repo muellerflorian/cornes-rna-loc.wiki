@@ -1,7 +1,8 @@
 # RNA localization
 * [Home][home]
-* [ImJoy][ImJoy]
-* [Axes-enrichment][axes-enrich]
+* [Using ImJoy][ImJoy]
+* Workflows
+    * [Enrichment along axes][axes-enrich]
 
 [home]: https://github.com/muellerflorian/cornes-rna-loc/wiki/Home
 [ImJoy]: https://github.com/muellerflorian/cornes-rna-loc/ImJoy
