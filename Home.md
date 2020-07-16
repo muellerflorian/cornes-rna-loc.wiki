@@ -1,4 +1,4 @@
-# Analyzing RNA localization patterns
+# Analyzing RNA localization patterns in c. elegans.
 
 Analysis is performed with ImJoy. 
 
