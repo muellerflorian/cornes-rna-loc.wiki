@@ -4,7 +4,7 @@ Analysis is performed with ImJoy.
 
 ## Installing and using ImJoy
 
-Please see dedicated WIKI page. 
+Please see dedicated [**WIKI page**](https://github.com/muellerflorian/cornes-rna-loc/wiki/ImJoy). 
 
 ## Worklows
 
