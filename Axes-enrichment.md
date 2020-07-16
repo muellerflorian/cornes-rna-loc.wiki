@@ -97,7 +97,12 @@ Once you loaded an image into FISH-quant, you can draw the outline in this tool.
 
 ## Automatic analysis of enrichment data
 
-This is done with an ImJoy plugin that can be installed from [**here**]().
+This is done with an ImJoy plugin that can be installed from 
+<a href="https://imjoy.io/#/app?w=fq-imjoy&plugin=muellerflorian/cornes-rna-loc:RNA-Axes-Enrichment&upgrade=1" target="_blank">**Install from here.**</a> 
+
+The plugin will be installed in the workspace `fq-imjoy`, where the FISH-quant is also installed. 
+
+Alternatively, you can also use the provided Jupyter notebook.
 
 The strict file-organization permits to batch process an entire folder. 
 
