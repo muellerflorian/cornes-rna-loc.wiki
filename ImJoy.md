@@ -122,7 +122,7 @@ pip install -U imjoy
 ### Plugin running on wrong engine
 You have several options
 
-* Disconnect or delete the engine the plugin is connecting to (see )[here](#managing-plugin-engines)).
+* Disconnect or delete the engine the plugin is connecting to see [here](#managing-plugin-engines)).
 * In the plugin menu (clicking on the little puzzle symbol left of the plugin name), select the appropriate engine.
 
 ### Remove conda environment
