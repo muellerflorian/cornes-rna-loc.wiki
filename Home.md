@@ -8,5 +8,5 @@ Please see dedicated [**WIKI page**](https://github.com/muellerflorian/cornes-rn
 
 ## Worklows
 
-* **RNA enrichment along axes**: 
+* **RNA enrichment along axes**: [here](https://github.com/muellerflorian/cornes-rna-loc/wiki/Axes-enrichment).
 
