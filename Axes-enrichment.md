@@ -45,7 +45,7 @@ facilitating the comparison of results.
 1. **Bend** is on the left side of the image.
 2. **???** is on the upper right side of the image.
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/img_orientation.png" width="600px"  alt="img_orientation.png" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/axes-enrich-img-orientation.png" width="600px"  alt="axes-enrich-img-orientation.png" >
 
 ## Split channels
 
@@ -99,7 +99,14 @@ Once you loaded an image into FISH-quant, you can draw the outline in this tool.
 
 This is done with an ImJoy plugin that can be installed from [**here**]().
 
-The strict file-organization permits to batch process an entire folder. You have to specify
+The strict file-organization permits to batch process an entire folder. 
+
+From the plugin menu, you have to specify a few parameters 
+
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/axes-enrich-plugin-menu.png" width="400px"  alt="axes-enrich-plugin-menu.png" >
+
+
+You have to specify
 
 1. Path to analysis folder.
 2. Image size
