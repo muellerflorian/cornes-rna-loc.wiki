@@ -45,7 +45,7 @@ facilitating the comparison of results.
 1. **Bend** is on the left side of the image.
 2. **???** is on the upper right side of the image.
 
-![img_orientation.png](img/img_orientation.png){: style="width:400px"}
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/img_orientation.png" width="600px"  alt="img_orientation.png" >
 
 ## Split channels
 
