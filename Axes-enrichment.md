@@ -77,7 +77,7 @@ For the analysis of the test-data the following parameters can be used to reprod
 
 1. `Regular expression`: `(?P<channel>.*)-(?P<file_ident>.*)_(?P<fov>.*)\.(?P<img_ext>.*)`
 2. IMPORTANT: disable `Z first` to read these data.
-3. `Channels`: name = `FISH`, identifier = `C1`
+3. `Channels`: name = `FISH`, identifier = `C1`. If you want to use the DAPI channel for annotations, you can also add `DAPI`, identifier = `C2`
 4. `LOG filter`: sigma_xy = 1, sigma_z = 1.25
 5. `RNA detection`: min_dist = 2, threshold = 37 
 
@@ -85,15 +85,15 @@ For the analysis of the test-data the following parameters can be used to reprod
 
 Once you loaded an image into FISH-quant, you can draw the outline in this tool. For this
 
-1. Double-click on the loaded image. This will open an image viewer.
+1. Double-click on the loaded image. If you have multiple channels, e.g. also a DAPI channel, select the desired one. This will open an image viewer.
 2. In this viewer, you can perform different annotations.
 3. Press on `+ Add layer` and select `vector` from the pulldown menu.
 4. Select the vector layer, and press on the pencil button to enable the `Draw mode`
 5. As the annotation geometry, select the symbol for `LineString`.
 6. Then draw **ONE** line defining the axes of the embryo.
-7. When you are satisfied with the annotation, you can export it by pressing on `Export` button.
-8. This will open a dialog stating ???, please confirm
-9. Save the annotation in the folder `analysis\axes_enrichment\annotation`, and under the same name as the image with the proposed file-extension `json`, e.g. `C1-wt_pos0.json`
+7. When you are satisfied with the annotation, you can export it by pressing on `Export` button. 
+8. This might open a dialog asking if the download location can be accessed, please confirm.
+9. Save the annotation in the folder `analysis\axes_enrichment\annotation`, and under the same **FISH** image with the file-extension `json`, e.g. `C1-wt_pos0.json`
 
 ## Automatic analysis of enrichment data
 
@@ -108,7 +108,7 @@ The strict file-organization permits to batch process an entire folder.
 
 ### Overview of analysis
 
-1. Each RNA is assinged to the closest point on the axes. RNAs that are further away than the defined threshold will be ignored. 
+1. Each RNA is assigned to the closest point on the axes. RNAs that are further away than the defined threshold will be ignored. 
 2. Distance along the axis is calculated.
    1. **0**: position of the "bend", i.e. the point that is the furthest on the left.
    2. Measurements start at the upper right part, i.e. negative distances are reported for the upper part. 
