@@ -42,8 +42,8 @@ For this workflow, please create an additional folder called `axes_enrichment` w
 Images are rotated to ensure the same orientation among different images in a data-set,
 facilitating the comparison of results.
 
-1. **Bend** is on the left side of the image.
-2. **???** is on the upper right side of the image.
+1. **Loop** is on the left side of the image.
+2. **Distal part** is on the upper right side of the image.
 
 <img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/axes-enrich-img-orientation.png" width="600px"  alt="axes-enrich-img-orientation.png" >
 
@@ -75,9 +75,9 @@ Please also read the next section on how to manually draw the axes along which R
 __Note for the test data__
 For the analysis of the test-data the following parameters can be used to reproduce the RNA detection
 
-1. `Regular expression`: `(?P<channel>.*)-(?P<file_ident>.*)_(?P<fov>.*)\\.(?P<img_ext>.*)`
+1. `Regular expression`: `(?P<channel>.*)-(?P<file_ident>.*)_(?P<fov>.*)\.(?P<img_ext>.*)`
 2. IMPORTANT: disable `Z first` to read these data.
-3. `Channels`: name = `FISH', identifier = `C1`
+3. `Channels`: name = `FISH`, identifier = `C1`
 4. `LOG filter`: sigma_xy = 1, sigma_z = 1.25
 5. `RNA detection`: min_dist = 2, threshold = 37 
 
