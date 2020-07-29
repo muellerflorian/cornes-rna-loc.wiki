@@ -109,9 +109,11 @@ The strict file-organization permits to batch process an entire folder.
 ### Overview of analysis
 
 1. Each RNA is assigned to the closest point on the axes. RNAs that are further away than the defined threshold will be ignored. 
-2. Distance along the axis is calculated.
-   1. **0**: position of the "bend", i.e. the point that is the furthest on the left.
-   2. Measurements start at the upper right part, i.e. negative distances are reported for the upper part. 
+2. Distancse along the axes are calculated.
+   1. **0**: position of the "loop", i.e. the point that is the furthest on the left.
+   2. Distances start at the distal part, i.e. negative distances are reported for the upper part. 
+3. RNA counts are attributed for each point along the axes. 
+4. RNA counts are rather sparse, and distances not exactly identical for different experiments. For these reasons, the data is also binned. Bins are determined from 0 for negative and positive distances with a user defined bin size. Thes binned measurements can then be easily summarized and compared.
 
 ### Using the plugin
 
