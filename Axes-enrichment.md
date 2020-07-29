@@ -64,7 +64,7 @@ The analysis involves 3 steps
 
 1. RNA detection to localize RNAs in 3D.
 2. Manually outlining the axes across the embryo along which RNA enrichment is then calculated.
-3. Calculate RNA enrichment.
+3. Calculate RNA enrichment. To facilitate combining/comparing results, counts will also be summarized in bins with a user-defined step-size.
 
 ## RNA detection
 
@@ -124,7 +124,7 @@ Option            | Type | Default           | Description
 `Path ANALYSIS`   | str  |                   | Full path to folder containing the analysis results.
 `Image size       | int  | 1024,1024         | Image size in pix in YX. Dimensions are separated by `,`
 `MAX dist`        | int  | 100               | Maximum allowed distance between an RNA and the outlined axes.
-`N avg`           | in   | 20                | Size of running average [pix] window to smooth data.
+`N bin`           | in   | 20                | Size of bin to summarize counts.
 
 Once specified, you can press on the plugin name and the folder will be processed. 
 
@@ -135,10 +135,14 @@ start with the name of the image and carry a suffix
 
 * **__axes_enrich.csv**: csv file with all information about the axes enrichment.
   * ax1, ax2: coordinates of the polygon defining the axes
-  * dist_orig: distance along axis (with 0 being the bend)
+  * dist_orig: distance along axes (in pixel, with 0 being the loop)
   * n_rna: number of spots for this data-point
   * n_rna_movavg: number of RNAs after calculating the smoothing average.
-  
+
+* **__axes_enrich__binned.csv**: csv file with binned counts.
+  * dist_bin: distance along axis (in pixel, with 0 being the loop)
+  * n_rna_bin: binned rna counts (sum or rnas in each bin). Values are the lower and upper limit of each bin, except for the last one where only the lower value is reported.   
+
 * **__axes_enrich.png**: plot summarizing the analysis results.
 
 
