@@ -3,6 +3,8 @@ Source code to analyze RNA localization in c. elegans.
 
 Workflow is implemented in Python and relies on ImJoy to provide an easy to use interface.
 
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/example-line_plots_ci" width="400px"  alt="example-line_plots_ci.png" >
+
 # Data preparation
 
 Images have to be saved as single-channel z-stacks, follow a naming convention permitting to
