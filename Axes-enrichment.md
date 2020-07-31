@@ -45,7 +45,7 @@ facilitating the comparison of results.
 1. **Loop** is on the left side of the image.
 2. **Distal part** is on the upper right side of the image.
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/axes-enrich-img-orientation.png" width="600px"  alt="axes-enrich-img-orientation.png" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/axes-enrich-img-orientation.png" width="600px"  alt="axes-enrich-img-orientation.png" >
 
 ## Split channels
 
@@ -119,7 +119,7 @@ The strict file-organization permits to batch process an entire folder.
 
 From the plugin menu, you have to specify some parameters 
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/axes-enrich-plugin-menu.png" width="400px"  alt="axes-enrich-plugin-menu.png" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/axes-enrich-plugin-menu.png" width="400px"  alt="axes-enrich-plugin-menu.png" >
 
 Option            | Type | Default           | Description
 ------------------|------|-------------------|-----------------------------------------------------------------
@@ -143,7 +143,7 @@ start with the name of the image and carry a suffix
 
 * **__axes_enrich__binned.csv**: csv file with binned counts.
   * dist_bin: distance along axis (in pixel, with 0 being the loop)
-  * n_rna_bin: binned rna counts (sum or rnas in each bin). Values are the lower and upper limit of each bin, except for the last one where only the lower value is reported.   
+  * n_rna_bin: binned rna counts (sum or rnas in each bin). Values are the lower and upper limits of each bin, except for the last one where only the lower value is reported.   
 
 * **__axes_enrich.png**: plot summarizing the analysis results.
 
@@ -158,7 +158,7 @@ This is done with an ImJoy plugin that can be installed from
 
 From the plugin menu, you have to specify some parameters 
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/plot-axes-enrich-plugin-menu.png" width="400px"  alt="axes-enrich-plugin-menu.png" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/plot-axes-enrich-plugin-menu.png" width="400px"  alt="axes-enrich-plugin-menu.png" >
 
 Option            | Type | Default           | Description
 ------------------|------|-------------------|-----------------------------------------------------------------
@@ -172,3 +172,5 @@ different plots saved as png and pdf.
 
 1. Summary plot where each data-sets is shown as a shaded line plot with the mean +/- standard deviation.
 2. Separate line plot for each data-set where each individual curve is shown.
+
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/example-line_plots_ci" width="400px"  alt="example-line_plots_ci.png" >
