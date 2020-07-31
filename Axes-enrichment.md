@@ -3,7 +3,7 @@ Source code to analyze RNA localization in c. elegans.
 
 Workflow is implemented in Python and relies on ImJoy to provide an easy to use interface.
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/example-line_plots_ci" width="400px"  alt="example-line_plots_ci.png" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/example-line_plots_ci.png" width="400px"  alt="example-line_plots_ci.png" >
 
 # Data preparation
 
@@ -119,9 +119,9 @@ The strict file-organization permits to batch process an entire folder.
 
 ### Using the plugin
 
-From the plugin menu, you have to specify some parameters 
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/axes-enrich-plugin-menu.png" width="300px"  alt="axes-enrich-plugin-menu.png" >
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/axes-enrich-plugin-menu.png" width="400px"  alt="axes-enrich-plugin-menu.png" >
+From the plugin menu, you have to specify some parameters 
 
 Option            | Type | Default           | Description
 ------------------|------|-------------------|-----------------------------------------------------------------
@@ -158,9 +158,9 @@ one experimental condition, e.g. `WT` or `mutant`.
 This is done with an ImJoy plugin that can be installed from 
 <a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:PLOT-Axes-Enrichment&upgrade=1" target="_blank">**Install from here.**</a> 
 
-From the plugin menu, you have to specify some parameters 
-
 <img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/plot-axes-enrich-plugin-menu.png" width="400px"  alt="axes-enrich-plugin-menu.png" >
+
+From the plugin menu, you have to specify some parameters 
 
 Option            | Type | Default           | Description
 ------------------|------|-------------------|-----------------------------------------------------------------
@@ -175,4 +175,4 @@ different plots saved as png and pdf.
 1. Summary plot where each data-sets is shown as a shaded line plot with the mean +/- standard deviation.
 2. Separate line plot for each data-set where each individual curve is shown.
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/example-line_plots_ci" width="400px"  alt="example-line_plots_ci.png" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/example-line_plots_ci.png" width="400px"  alt="example-line_plots_ci.png" >
