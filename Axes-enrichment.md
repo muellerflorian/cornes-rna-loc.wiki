@@ -100,7 +100,7 @@ Once you loaded an image into FISH-quant, you can draw the outline in this tool.
 ## Automatic analysis of enrichment data
 
 This is done with an ImJoy plugin that can be installed from 
-<a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:CALC-Axes-Enrichment&upgrade=1" target="_blank">**Install from here.**</a> 
+<a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:CALC-Axes-Enrichment&upgrade=1" target="_blank">**here.**</a> 
 
 The plugin will be installed in the workspace `fq-main`, where the FISH-quant is also installed. 
 
@@ -156,7 +156,7 @@ folder. Different experimental conditions can be specified with strings. All fil
 one experimental condition, e.g. `WT` or `mutant`.
 
 This is done with an ImJoy plugin that can be installed from 
-<a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:PLOT-Axes-Enrichment&upgrade=1" target="_blank">**Install from here.**</a> 
+<a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:PLOT-Axes-Enrichment&upgrade=1" target="_blank">**here.**</a> 
 
 <img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/plot-axes-enrich-plugin-menu.png" width="300px"  alt="axes-enrich-plugin-menu.png" >
 
