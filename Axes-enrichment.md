@@ -158,7 +158,7 @@ one experimental condition, e.g. `WT` or `mutant`.
 This is done with an ImJoy plugin that can be installed from 
 <a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:PLOT-Axes-Enrichment&upgrade=1" target="_blank">**Install from here.**</a> 
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/plot-axes-enrich-plugin-menu.png" width="400px"  alt="axes-enrich-plugin-menu.png" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/plot-axes-enrich-plugin-menu.png" width="300px"  alt="axes-enrich-plugin-menu.png" >
 
 From the plugin menu, you have to specify some parameters 
 
