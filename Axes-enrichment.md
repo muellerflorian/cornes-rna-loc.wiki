@@ -98,7 +98,7 @@ Once you loaded an image into FISH-quant, you can draw the outline in this tool.
 ## Automatic analysis of enrichment data
 
 This is done with an ImJoy plugin that can be installed from 
-<a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:RNA-Axes-Enrichment&upgrade=1" target="_blank">**Install from here.**</a> 
+<a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:CALC-Axes-Enrichment&upgrade=1" target="_blank">**Install from here.**</a> 
 
 The plugin will be installed in the workspace `fq-main`, where the FISH-quant is also installed. 
 
@@ -123,7 +123,7 @@ From the plugin menu, you have to specify some parameters
 
 Option            | Type | Default           | Description
 ------------------|------|-------------------|-----------------------------------------------------------------
-`Path ANALYSIS`   | str  |                   | Full path to folder containing the analysis results.
+`Path ANALYSIS`   | str  |                   | Full path to the folder containing the analysis results.
 `Image size       | int  | 1024,1024         | Image size in pix in YX. Dimensions are separated by `,`
 `MAX dist`        | int  | 100               | Maximum allowed distance between an RNA and the outlined axes.
 `N bin`           | in   | 20                | Size of bin to summarize counts.
@@ -147,4 +147,28 @@ start with the name of the image and carry a suffix
 
 * **__axes_enrich.png**: plot summarizing the analysis results.
 
+## Create summary plots from multiple data-sets
 
+We provide an ImJoy plugin that allows to create summary plots from multiple data-sets. It assumes that all results are in the same
+folder. Different experimental conditions can be specified with strings. All files having a given string will be considered as 
+one experimental condition, e.g. `WT` or `mutant`.
+
+This is done with an ImJoy plugin that can be installed from 
+<a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:PLOT-Axes-Enrichment&upgrade=1" target="_blank">**Install from here.**</a> 
+
+From the plugin menu, you have to specify some parameters 
+
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/plot-axes-enrich-plugin-menu.png" width="400px"  alt="axes-enrich-plugin-menu.png" >
+
+Option            | Type | Default           | Description
+------------------|------|-------------------|-----------------------------------------------------------------
+`Path RESULTS`    | str  |                   | Full path to the folder containing the analysis results.
+`Path SAVE`       | str  |                   | Full path to the folder where results will be saved.
+`Data sets`       | int  | WT,mutant         | List of data-sets, each data-set is defined with a unique string that has to be contained in the file-name. Different data-sets are separate by a `,`. Don't use extra spaces.
+`Pixel-size`      | float| 0.104             | Pixel-size in micrometer
+
+The plugin will go over all result files in the specified folder and pool them based on the specified data-sets. It will create
+different plots saved as png and pdf.
+
+1. Summary plot where each data-sets is shown as a shaded line plot with the mean +/- standard deviation.
+2. Separate line plot for each data-set where each individual curve is shown.
