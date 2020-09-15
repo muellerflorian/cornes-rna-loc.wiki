@@ -13,7 +13,7 @@
         dedicated to a specific data processing task. Workspaces can be selected from little puzzle 
         symbol in the upper left part of the interface.
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/imjoy-interface.png" width="600px"  alt="imjoy-interface.png" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/imjoy-interface.png" width="600px"  alt="imjoy-interface.png" >
 
 ## Basic usage
 
@@ -25,7 +25,7 @@ If you press on the installation link, the ImJoy app will open and display a
 dialog asking if you want to install the specified plugin. To confirm, press 
 the `install` button.
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/imjoy-plugin-installation.png" width="500px"  alt="imjoy-plugin-installation.png" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/imjoy-plugin-installation.png" width="500px"  alt="imjoy-plugin-installation.png" >
 
 These installation links also specify in which [ImJoy workspaces](tools-imjoy.md#opening-a-workspace) the plugin will be installed. 
 
@@ -39,7 +39,7 @@ and select the workspace `fq-main` for this package.
 If **updates** for the installed plugins 
 are available, you will see a corresponding symbol next to the plugin name.
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/imjoy-workspace.gif" width="500px" alt="imjoy-workspace.gif" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/imjoy-workspace.gif" width="500px" alt="imjoy-workspace.gif" >
 
 ## Running Python plugins
 
@@ -57,7 +57,7 @@ to which ImJoy can connect.
     If you launch a Jupyter notebook for the first time, you have to provide this URL to ImJoy
     (indicated below with **First time only**). After this, ImJoy will remember it. 
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/terminal-launch-jupyter.png" width="500px"  alt="terminal-launch-jupyter.png" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/terminal-launch-jupyter.png" width="500px"  alt="terminal-launch-jupyter.png" >
 
 1. Launch a **Jupyter Engine for ImJoy**:
 
@@ -80,14 +80,14 @@ to which ImJoy can connect.
     If yoy have multiple engines, you have to choose on which engine the plugin should be running 
     (more details [below](#plugin-running-on-wrong-engine)).
    
-    <img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/imjoy-connect-jupyter.gif" width="500px"  alt="imjoy-connect-jupyter.gif" >
+    <img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/imjoy-connect-jupyter.gif" width="500px"  alt="imjoy-connect-jupyter.gif" >
 
 ### Managing plugin engines
 
 ImJoy remembers the plugin engines it connected to (including the token). You can obtain the list of all
 registered engines by pressing on the rocket symbol.
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/dev/img/imjoy-plugin-manager.png" width="500px"  alt="imjoy-plugin-manager.png" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/imjoy-plugin-manager.png" width="500px"  alt="imjoy-plugin-manager.png" >
 
 * **Connected engines** will be shown with their name in black, and a red cross next to the name. Pressing the cross will disconnect ImJoy from the engine, but it will remain in the list.
 * **Known engines** (but not connected) will be shown with their name in gray, with a little trash symbol next to them. Pressing on the trash symbol will remove the engine.
