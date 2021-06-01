@@ -64,9 +64,9 @@ If your images are stored as multi-channel z-stacks you have to split these imag
 
 The analysis involves 3 steps
 
-1. RNA detection to localize RNAs in 3D.
-2. Manually outlining the axes across the embryo along which RNA enrichment is then calculated.
-3. Calculate RNA enrichment. To facilitate combining/comparing results, counts will also be summarized in bins with a user-defined step-size.
+1. **RNA detection** to localize RNAs in 3D.
+2. **Manually outlining the axes **across the embryo along which RNA enrichment is then calculated.
+3. **Calculate RNA enrichment**. To facilitate combining/comparing results, counts will also be summarized in bins with a user-defined step-size.
 
 ## RNA detection
 
@@ -83,7 +83,7 @@ For the analysis of the test-data the following parameters can be used to reprod
 4. `LOG filter`: sigma_xy = 1, sigma_z = 1.25
 5. `RNA detection`: min_dist = 2, threshold = 37 
 
-## Manual outline of axes
+## Manual outlining of axes
 
 Once you loaded an image into FISH-quant, you can draw the outline in this tool. For this
 
@@ -111,11 +111,11 @@ The strict file-organization permits to batch process an entire folder.
 ### Overview of analysis
 
 1. Each RNA is assigned to the closest point on the axes. RNAs that are further away than the defined threshold will be ignored. 
-2. Distancse along the axes are calculated.
+2. Distance along the axes are calculated.
    1. **0**: position of the "loop", i.e. the point that is the furthest on the left.
    2. Distances start at the distal part, i.e. negative distances are reported for the upper part. 
 3. RNA counts are attributed for each point along the axes. 
-4. RNA counts are rather sparse, and distances not exactly identical for different experiments. For these reasons, the data is also binned. Bins are determined from 0 for negative and positive distances with a user defined bin size. Thes binned measurements can then be easily summarized and compared.
+4. RNA counts are rather sparse and distances not exactly identical for different experiments. For these reasons, the data is also binned. Bins are determined from 0 for negative and positive distances with a user-defined bin size. Thes binned measurements can then be easily summarized and compared.
 
 ### Using the plugin
 
@@ -128,7 +128,7 @@ Option            | Type | Default           | Description
 `Path ANALYSIS`   | str  |                   | Full path to the folder containing the analysis results.
 `Image size       | int  | 1024,1024         | Image size in pix in YX. Dimensions are separated by `,`
 `MAX dist`        | int  | 100               | Maximum allowed distance between an RNA and the outlined axes.
-`N bin`           | in   | 20                | Size of bin to summarize counts.
+`N bin`           | in   | 20                | Bin size to summarize counts.
 
 Once specified, you can press on the plugin name and the folder will be processed. 
 
@@ -136,6 +136,8 @@ Once specified, you can press on the plugin name and the folder will be processe
 
 Several result files will be saved in the folder `analysis\axes_enrichment\results`. The file-names
 start with the name of the image and carry a suffix
+
+* **rna-counts-per-file.csv**: csv file with summary of RNA counts for each analyzed file. Contains the total number of detected RNAs, their mean/median intensity as well as their standard deviation. 
 
 * **__axes_enrich.csv**: csv file with all information about the axes enrichment.
   * ax1, ax2: coordinates of the polygon defining the axes
