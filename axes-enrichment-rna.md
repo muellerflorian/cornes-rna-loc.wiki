@@ -77,11 +77,10 @@ Please also read the next section on how to manually draw the axes along which R
 __Note for the test data__
 For the analysis of the test-data the following parameters can be used to reproduce the RNA detection
 
-1. `Regular expression`: `(?P<channel>.*)-(?P<file_ident>.*)_(?P<fov>.*)\.(?P<img_ext>.*)`
-2. IMPORTANT: disable `Z first` to read these data.
-3. `Channels`: name = `FISH`, identifier = `C1`. If you want to use the DAPI channel for annotations, you can also add `DAPI`, identifier = `C2`
-4. `LOG filter`: sigma_xy = 1, sigma_z = 1.25
-5. `RNA detection`: min_dist = 2, threshold = 37 
+1. `Regular expression`: `(?P<file_ident>.*)_(?P<fov>.*)_(?P<channel>.*)\.(?P<img_ext>.*)`
+2. `Channels`: name = `FISH`, identifier = `w2CY5`. If you want to use the DAPI channel for annotations, you can also add `DAPI`, identifier = `w1DAPI`
+3. `LOG filter`: sigma_xy = 1, sigma_z = 1
+4. `RNA detection`: min_dist = 2, threshold = 37 
 
 ## Manual outlining of axes
 
@@ -90,7 +89,7 @@ Once you loaded an image into FISH-quant, you can draw the outline in this tool.
 1. Double-click on the loaded image. If you have multiple channels, e.g. also a DAPI channel, select the desired one. This will open an image viewer.
 2. In this viewer, you can perform different annotations.
 3. Press on `+ Add layer` and select `vector` from the pulldown menu.
-4. Select the vector layer, and press on the pencil button to enable the `Draw mode`
+4. Select the vector layer, and press the pencil button to enable the `Draw mode`
 5. As the annotation geometry, select the symbol for `LineString`.
 6. Then draw **ONE** line defining the axes of the embryo.
 7. When you are satisfied with the annotation, you can export it by pressing on `Export` button. 
@@ -106,7 +105,7 @@ The plugin will be installed in the workspace `fq-main`, where the FISH-quant is
 
 Alternatively, you can also use the provided Jupyter notebook.
 
-The strict file-organization permits to batch process an entire folder. 
+The strict file organization permits batch processing an entire folder. 
 
 ### Overview of analysis
 
@@ -119,14 +118,14 @@ The strict file-organization permits to batch process an entire folder.
 
 ### Using the plugin
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/axes-enrich-plugin-menu.png" width="300px"  alt="axes-enrich-plugin-menu.png" >
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/axes-enrich-rna-plugin-menu.png" width="300px" alt="axes-enrich-plugin-menu.png" >
 
 From the plugin menu, you have to specify some parameters 
 
 Option            | Type | Default           | Description
 ------------------|------|-------------------|-----------------------------------------------------------------
 `Path ANALYSIS`   | str  |                   | Full path to the folder containing the analysis results.
-`Image size       | int  | 1024,1024         | Image size in pix in YX. Dimensions are separated by `,`
+`Suffix results`  | str  |                   | String that can be used as a suffix for the spot detection results, e.g. `-indiv` to indicate detection of individual RNA molecules which should then be saved in the folder `spot_detection-indiv`. The same suffix will be used to store the enrichment analysis. 
 `MAX dist`        | int  | 100               | Maximum allowed distance between an RNA and the outlined axes.
 `N bin`           | in   | 20                | Bin size to summarize counts.
 
@@ -134,8 +133,10 @@ Once specified, you can press on the plugin name and the folder will be processe
 
 ## Results
 
-Several result files will be saved in the folder `analysis\axes_enrichment\results`. The file-names
-start with the name of the image and carry a suffix
+Several result files will be saved in the folder `analysis\axes_enrichment\results[suffix-results]`. The `suffix-results` allows to analyze
+spot detection results with different intensity thresholds, e.g. for the detection of individual RNAs or transcription sites.
+
+The file names start with the name of the image and carry a suffix
 
 * **rna-counts-per-file.csv**: csv file with summary of RNA counts for each analyzed file. Contains the total number of detected RNAs, their mean/median intensity as well as their standard deviation. 
 
@@ -168,7 +169,7 @@ Option            | Type | Default           | Description
 ------------------|------|-------------------|-----------------------------------------------------------------
 `Path RESULTS`    | str  |                   | Full path to the folder containing the analysis results.
 `Path SAVE`       | str  |                   | Full path to the folder where results will be saved.
-`Data sets`       | int  | WT,mutant         | List of data-sets, each data-set is defined with a unique string that has to be contained in the file-name. Different data-sets are separate by a `,`. Don't use extra spaces.
+`Data sets`       | int  | WT, mutant         | List of data-sets, each data-set is defined with a unique string that has to be contained in the file-name. Different data-sets are separate by a `,`. Don't use extra spaces.
 `Pixel-size`      | float| 0.104             | Pixel-size in micrometer
 
 The plugin will go over all result files in the specified folder and pool them based on the specified data-sets. It will create
