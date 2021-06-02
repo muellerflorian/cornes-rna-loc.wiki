@@ -1,12 +1,8 @@
 # Analyzing RNA localization patterns in c. elegans.
 
-Analysis is performed with ImJoy. 
-
-## Installing and using ImJoy
-
-Please see dedicated [**WIKI page**](https://github.com/muellerflorian/cornes-rna-loc/wiki/ImJoy). 
+Most of the analysis is performed with **ImJoy plugins implemented in Python**. To use them, you first have to install the ImJoy Python plugin engine, and then install the plugins. Please see dedicated [**page**](https://github.com/muellerflorian/cornes-rna-loc/wiki/ImJoy) for more details on how this is done. 
 
 ## Workflows
 
-* **RNA enrichment along axes**: [here](https://github.com/muellerflorian/cornes-rna-loc/wiki/Axes-enrichment).
-
+* **RNA enrichment along axes**: [here](https://github.com/muellerflorian/cornes-rna-loc/wiki/axes-enrichment-rna).
+* **Intensity enrichment along axes**: [here](https://github.com/muellerflorian/cornes-rna-loc/wiki/axes-enrichment-intensity).
