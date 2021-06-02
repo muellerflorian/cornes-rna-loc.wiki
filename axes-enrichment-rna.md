@@ -1,7 +1,7 @@
 
-Source code to analyze RNA localization in c. elegans. 
+Source code to analyze RNA levels along an annotated axes in c. elegans. 
 
-Workflow is implemented in Python and relies on ImJoy to provide an easy to use interface.
+Workflow is implemented in Python and relies on ImJoy to provide an easy-to-use interface.
 
 <img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/example-line_plots_ci.png" width="400px"  alt="example-line_plots_ci.png" >
 
