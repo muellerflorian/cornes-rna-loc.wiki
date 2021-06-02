@@ -65,7 +65,7 @@ If your images are stored as multi-channel z-stacks you have to split these imag
 The analysis involves 3 steps
 
 1. **RNA detection** to localize RNAs in 3D.
-2. **Manually outlining the axes **across the embryo along which RNA enrichment is then calculated.
+2. **Manually outlining the axes** across the embryo along which RNA enrichment is then calculated.
 3. **Calculate RNA enrichment**. To facilitate combining/comparing results, counts will also be summarized in bins with a user-defined step-size.
 
 ## RNA detection
