@@ -114,7 +114,7 @@ conda activate fq-imjoy
 **Install code Jupyter optimized for ImJoy**:
 
 ```
-pip install -U imjoy
+pip install -U imjoy[jupyter]
 ```
 
 ## FAQ
