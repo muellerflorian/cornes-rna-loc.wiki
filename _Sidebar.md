@@ -2,7 +2,8 @@
 * [Home][home]
 * [Using ImJoy][ImJoy]
 * Workflows
-    * [Enrichment along axes][axes-enrich]
+    * [RNA enrichment along axes]axes-enrich-rna]
+    * [Intensity enrichment along axes][axes-enrich-intensity]
 
 [home]: https://github.com/muellerflorian/cornes-rna-loc/wiki/Home
 [ImJoy]: https://github.com/muellerflorian/cornes-rna-loc/wiki/ImJoy
