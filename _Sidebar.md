@@ -6,5 +6,5 @@
 
 [home]: https://github.com/muellerflorian/cornes-rna-loc/wiki/Home
 [ImJoy]: https://github.com/muellerflorian/cornes-rna-loc/wiki/ImJoy
-[axes-enrich]: https://github.com/muellerflorian/cornes-rna-loc/wiki/Axes-enrichment
-
+[axes-enrich-rna]: https://github.com/muellerflorian/cornes-rna-loc/wiki/axes-enrichment-rna
+[axes-enrich-intensity]: https://github.com/muellerflorian/cornes-rna-loc/wiki/axes-enrichment-intensity
