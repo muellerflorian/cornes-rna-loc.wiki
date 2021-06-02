@@ -144,7 +144,6 @@ The file names start with the name of the image and carry a suffix
   * ax1, ax2: coordinates of the polygon defining the axes
   * dist_orig: distance along axes (in pixel, with 0 being the loop)
   * n_rna: number of spots for this data-point
-  * n_rna_movavg: number of RNAs after calculating the smoothing average.
 
 * **__axes_enrich__binned.csv**: csv file with binned counts.
   * dist_bin: distance along axis (in pixel, with 0 being the loop)
