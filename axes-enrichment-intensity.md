@@ -14,23 +14,25 @@ Workflow is implemented in Python and relies on ImJoy to provide an easy-to-use 
 3. Pixels, or more precisely their intensity values, are attributed for each point along the axes. 
 4. For each point on the axis, the assigned intensity values are analyzed and the specified quantile assigned.
 
-# Getting started: data organization & annotation
+# How to perform analysis 
+
+## Data organization & annotation
 
 Please consult the plugin about RNA enrichment along an axis for how to
 
 * Organize the data
 * Annotate an axis
 
-## Automatic analysis of enrichment data
+## ImJoy plugin
 
-This is done with an **ImJoy plugin** that can be installed from 
+The automated analysis is performed with an **ImJoy plugin** that can be installed from 
 <a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:CALC-axes-enrich-INT&upgrade=1" target="_blank">**here.**</a> 
 
 The plugin will be installed in the workspace `fq-main`, where the FISH-quant is also installed. 
 
 The strict file organization permits batch processing an entire folder. 
 
-### Using the plugin
+## Using the plugin
 
 <img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/axes-enrich-int-plugin-menu.png" width="300px" alt="axes-enrich-int-plugin-menu.png" >
 
