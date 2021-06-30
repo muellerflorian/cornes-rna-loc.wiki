@@ -3,11 +3,7 @@ Source code to analyze **intensity levels** along an annotated axes in c. elegan
 
 Workflow is implemented in Python and relies on ImJoy to provide an easy-to-use interface.
 
-**ImJoy plugin** can be installed from 
-<a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:CALC-axes-enrich-INT&upgrade=1" target="_blank">**here.**</a> 
-
 <img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/axes-enrich-intensity.png" width="400px"  alt="axes-enrich-intensity.png" >
-
 
 # Overview of analysis
 
@@ -24,6 +20,15 @@ Please consult the plugin about RNA enrichment along an axis for how to
 
 * Organize the data
 * Annotate an axis
+
+## Automatic analysis of enrichment data
+
+This is done with an **ImJoy plugin** that can be installed from 
+<a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:CALC-axes-enrich-INT&upgrade=1" target="_blank">**here.**</a> 
+
+The plugin will be installed in the workspace `fq-main`, where the FISH-quant is also installed. 
+
+The strict file organization permits batch processing an entire folder. 
 
 ### Using the plugin
 
