@@ -3,10 +3,10 @@ Source code to analyze **intensity levels** along an annotated axes in c. elegan
 
 Workflow is implemented in Python and relies on ImJoy to provide an easy-to-use interface.
 
-<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/axes-enrich-intensity.png" width="400px"  alt="axes-enrich-intensity.png" >
-
 **ImJoy plugin** can be installed from 
 <a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:CALC-axes-enrich-INT&upgrade=1" target="_blank">**here.**</a> 
+
+<img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/axes-enrich-intensity.png" width="400px"  alt="axes-enrich-intensity.png" >
 
 
 # Overview of analysis
