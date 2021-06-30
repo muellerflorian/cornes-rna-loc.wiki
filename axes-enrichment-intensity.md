@@ -5,6 +5,9 @@ Workflow is implemented in Python and relies on ImJoy to provide an easy-to-use 
 
 <img src="https://github.com/muellerflorian/cornes-rna-loc/blob/master/img/axes-enrich-intensity.png" width="400px"  alt="axes-enrich-intensity.png" >
 
+**ImJoy plugin** can be installed from 
+<a href="https://imjoy.io/#/app?w=fq-main&plugin=muellerflorian/cornes-rna-loc:CALC-axes-enrich-INT&upgrade=1" target="_blank">**here.**</a> 
+
 
 # Overview of analysis
 
